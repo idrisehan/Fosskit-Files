@@ -1,0 +1,1 @@
+Minimalist, 100% offline, open-source file manager with OLED black theme.

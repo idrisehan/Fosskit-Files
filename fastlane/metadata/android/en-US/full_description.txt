@@ -1,0 +1,13 @@
+Fosskit Files is a modern, privacy-focused, 100% offline open-source file manager for Android, part of the Fosskit app suite.
+
+Features:
+- Pure Black OLED (#000000), Dark, and Light themes with 6 accent palettes
+- Storage Dashboard for Internal Storage, SD cards, and USB OTG drives
+- Quick category views (Downloads, Images, Videos, Audio, Documents, APKs, Large Files 50 MB+) and Recent files
+- Real image, video, and APK app icon thumbnails with zero third-party libraries
+- Global search across all folders and Pinned Folders on Home
+- Breadcrumb navigation, List/Grid view toggle, sorting (Name, Date, Size, Type), hidden files toggle, and Pull-to-Refresh
+- Full file operations: Multi-select, Copy, Move, Rename, Delete, New Folder, Share, Open with system apps, and File Properties with MD5/SHA-256 checksums
+- Built-in ZIP archive compression and extraction
+- Built-in plain text viewer and editor
+- 100% offline: no INTERNET permission, zero ads, zero trackers

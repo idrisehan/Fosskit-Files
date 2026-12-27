@@ -1,0 +1,7 @@
+Initial release (v1.0.0) of Fosskit Files:
+- Storage dashboard with Internal, SD card, and USB OTG support
+- Quick categories, Large Files (50 MB+), Recent files, Global Search, and Pinned Folders
+- Real image, video, and APK icon thumbnails
+- Full file browser with breadcrumbs, List/Grid view, sorting, and Pull-to-Refresh
+- Multi-select file operations, MD5/SHA-256 checksums, ZIP compress/extract, and built-in text viewer/editor
+- Pure Black OLED, Dark, and Light themes with 6 accent palettes
